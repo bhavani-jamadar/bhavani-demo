@@ -1,2 +1,3 @@
 # bhavani-demo
-This is my Frist Git Repository.
+This is my First Git Repository.
+Author - Bhavani Jamadar
